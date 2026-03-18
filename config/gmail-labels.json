@@ -1,0 +1,32 @@
+{
+  "labels": {
+    "travel": {
+      "name": "Travel-Bookings",
+      "description": "Label for travel-related emails (flights, hotels, itineraries)",
+      "note": "Cannot use 'travel' as it is a reserved Gmail system label"
+    },
+    "receipts": {
+      "name": "Receipts",
+      "description": "Label for receipt and invoice emails"
+    }
+  },
+  "reserved_system_labels": [
+    "travel",
+    "important",
+    "starred",
+    "sent",
+    "inbox",
+    "trash",
+    "spam",
+    "drafts",
+    "unread",
+    "chat",
+    "forums",
+    "updates",
+    "promotions",
+    "social",
+    "personal",
+    "purchases",
+    "finance"
+  ]
+}
